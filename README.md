@@ -5,7 +5,7 @@
   <a href="https://www.linkedin.com/in/mvgentil/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
-Sou um Engenheiro de Dados Júnior com experiencia em Python e SQL. Atualmente estudo e aprofundo minhas habilidades em Cloud (AWS e GCP) e Databricks.
+Sou um Engenheiro de Dados com experiencia em Python e SQL. Atualmente estudo e aprofundo minhas habilidades em IA, Cloud (AWS e GCP) e Databricks.
 
 ---
 
